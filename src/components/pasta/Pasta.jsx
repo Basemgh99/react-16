@@ -1,7 +1,7 @@
 
 import axios from 'axios';
 import React, { useEffect, useState } from 'react'
-import Loader from '../Loader/Loader';
+import Loader from '../loader/Loader';
 import Recipe from '../recipe/recipe';
 
 
